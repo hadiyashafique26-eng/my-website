@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Aura Studios</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./css%20for%20website/style.css">
+    <link rel="stylesheet" href="./css%20for%20website/responsive.css">
+
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Aura Studios
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT HERO -->
+
+    <section class="contact-hero">
+
+        <p class="section-label">
+            HAVE A QUESTION?
+        </p>
+
+        <h1>
+            We'd love to hear<br>
+            from you.
+        </h1>
+
+        <p>
+            Have a project in mind, a question about our services,
+            or simply want to say hello? Send us a message.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT CONTENT -->
+
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form-box">
+
+                <p class="section-label">
+                    START A CONVERSATION
+                </p>
+
+                <h2>
+                    Tell us about your project.
+                </h2>
+
+                <p class="form-intro">
+                    Fill out the form and we'll get back to you as soon as possible.
+                </p>
+
+
+                <form id="contactForm"
+                      action="https://formspree.io/f/YOUR_FORM_ID"
+                      method="POST">
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="you@example.com"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What can we help you with?"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="7"
+                            placeholder="Tell us a little about your project..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="contact-submit">
+                        Send Message →
+                    </button>
+
+
+                    <p id="formMessage" class="form-message"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-info">
+
+                <div class="info-card">
+
+                    <span class="info-icon">
+                        @
+                    </span>
+
+                    <div>
+
+                        <p class="info-label">
+                            EMAIL
+                        </p>
+
+                        <a href="mailto:hello@aurastudios.com">
+                            hello@aurastudios.com
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span class="info-icon">
+                        NY
+                    </span>
+
+                    <div>
+
+                        <p class="info-label">
+                            STUDIO
+                        </p>
+
+                        <p>
+                            New York City, NY
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span class="info-icon">
+                        →
+                    </span>
+
+                    <div>
+
+                        <p class="info-label">
+                            RESPONSE TIME
+                        </p>
+
+                        <p>
+                            Usually within 1–2 business days
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MAP -->
+
+                <div class="map-box">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=New+York+City,+NY&output=embed"
+                        width="100%"
+                        height="350"
+                        style="border:0;"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   <!-- =========================
+     PREMIUM FOOTER
+========================= -->
+
+<footer class="site-footer">
+
+    <!-- CTA SECTION -->
+
+    <div class="footer-cta">
+
+        <div class="footer-cta-glow glow-one"></div>
+        <div class="footer-cta-glow glow-two"></div>
+
+        <p class="footer-eyebrow">
+            HAVE A PROJECT IN MIND?
+        </p>
+
+        <h2>
+            Let's create something
+            <span>memorable.</span>
+        </h2>
+
+        <p class="footer-cta-text">
+            From bold identities to thoughtful digital experiences,
+            we're here to turn your ideas into something people remember.
+        </p>
+
+        <a href="contact.html" class="footer-cta-button">
+            Start a Project
+            <span>↗</span>
+        </a>
+
+    </div>
+
+
+    <!-- FOOTER MAIN -->
+
+    <div class="footer-main">
+
+        <!-- BRAND -->
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+                Aura<span>.</span>
+            </a>
+
+            <p>
+                Creative digital experiences,
+                thoughtful brands, and websites
+                built to stand out.
+            </p>
+
+            <div class="footer-location">
+                <span class="location-dot"></span>
+                New York City, NY
+            </div>
+
+        </div>
+
+
+        <!-- EXPLORE -->
+
+        <div class="footer-column">
+
+            <h3>
+                Explore
+            </h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="blog.html">Blog</a>
+
+        </div>
+
+
+        <!-- SERVICES -->
+
+        <div class="footer-column">
+
+            <h3>
+                Services
+            </h3>
+
+            <a href="services.html">Branding</a>
+            <a href="services.html">Web Design</a>
+            <a href="services.html">Digital Experiences</a>
+            <a href="services.html">Strategy</a>
+
+        </div>
+
+
+        <!-- CONNECT -->
+
+        <div class="footer-column">
+
+            <h3>
+                Connect
+            </h3>
+
+            <a href="mailto:hello@aurastudios.com">
+                Email
+                <span>↗</span>
+            </a>
+
+            <a href="#" target="_blank">
+                Instagram
+                <span>↗</span>
+            </a>
+
+            <a href="#" target="_blank">
+                LinkedIn
+                <span>↗</span>
+            </a>
+
+            <a href="contact.html">
+                Contact
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- GIANT BACKGROUND WORD -->
+
+    <div class="footer-watermark">
+        AURA
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Aura Studios. All rights reserved.
+        </p>
+
+        <div class="footer-bottom-links">
+
+            <a href="#">
+                Privacy
+            </a>
+
+            <a href="#">
+                Terms
+            </a>
+
+            <a href="#">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+
+<script src="css for website/Javascript for website/script.js"></script>
+
+</html>
